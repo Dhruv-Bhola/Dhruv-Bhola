@@ -1,7 +1,7 @@
 # Hi 👋, I'm Dhruv Bhola
 
 <p>🎓 MCA Student at IIIT Bhopal</p>
-<p>📡 AI/ML for Tree Canopy Detection - Project Intern at National Remote Sensing Centre, ISRO, Hyderabad</p>
+<p>📡 AI/ML for Tree Canopy Detection - Project Intern at National Remote Sensing Centre, ISRO</p>
 <p>🚀 Ex-R&D Intern at IIST, Thiruvananthapuram</p>
 <p>🤖 Passionate about Artificial Intelligence, Machine Learning, Computer Vision, and Geospatial AI</p>
 
